@@ -26,7 +26,7 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <br>Laravel
     </td>
     <td align="center" width="96">
-      <img src="https://images.seeklogo.com/logo-png/27/1/yii-logo-png_seeklogo-274104.png" width="48" height="48" alt="Yii2" />
+      <img src="https://avatars.githubusercontent.com/u/993323?s=280&v=4" width="48" height="48" alt="Yii2" />
       <br>Yii2
     </td>
     <td align="center" width="96">
@@ -80,7 +80,7 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <br>Tailwind
     </td>
     <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="48" height="48" alt="Playwright" />
+      <img src="https://images.seeklogo.com/logo-png/43/1/playwright-logo-png_seeklogo-435674.png" width="48" height="48" alt="Playwright" />
       <br>Playwright
     </td>
   </tr>
