@@ -118,4 +118,10 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <br>Git
     </td>
   </tr>
+  <tr>
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-plain.svg" width="48" height="48" alt="Bootstrap" />
+      <br>Bootstrap 5
+    </td>  
+  </tr>
 </table>   
