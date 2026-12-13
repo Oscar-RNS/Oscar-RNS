@@ -13,7 +13,9 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
 [![Email](https://img.shields.io/badge/✉_Email-rene.nava2016%40outlook.com-blue?style=for-the-badge)](mailto:rene.nava2016@outlook.com)   
 
 ---
-### 🚀 Proyectos Personales
+### 🔬 Laboratorio
+
+> Prácticas, experimentos y soluciones
 
 <table>
   <tr>
