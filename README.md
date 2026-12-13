@@ -13,6 +13,29 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
 [![Email](https://img.shields.io/badge/✉_Email-rene.nava2016%40outlook.com-blue?style=for-the-badge)](mailto:rene.nava2016@outlook.com)   
 
 ---
+### 🚀 Proyectos Personales
+
+<table>
+  <tr>
+    <td align="center" width="300" valign="top">
+      <a href="https://sintoniatotal.orns.com" target="_blank">
+        <img src="https://img.shields.io/badge/🔗_Visitar_Proyecto-00B8D4?style=for-the-badge" alt="Visitar" />
+      </a>
+      <br><br>
+      <b>📦 Nombre del Proyecto 1</b><br>
+      <small>
+        Descripción breve de lo que resuelve el proyecto.
+      </small>
+      <br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" width="20" height="20" alt="Next.js" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" alt="React" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="20" height="20" alt="TypeScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="20" height="20" alt="Tailwind" />
+    </td>
+  </tr>
+</table>   
+
+---
 ### 🛠️ Stack Tecnológico
 
 <table>
