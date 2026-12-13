@@ -22,7 +22,7 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
         <img src="https://img.shields.io/badge/🔗_Visitar_Proyecto-00B8D4?style=for-the-badge" alt="Visitar" />
       </a>
       <br><br>
-      <b>📦 Nombre del Proyecto 1</b><br>
+      <b>📻 SINTONÍA TOTAL</b><br>
       <small>
         Descripción breve de lo que resuelve el proyecto.
       </small>
