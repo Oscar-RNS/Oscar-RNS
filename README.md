@@ -52,7 +52,7 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="20" height="20" alt="Tailwind" />
     </td>
     <td align="center" width="300" valign="top">
-      <a href="https://movie.orns.me" target="_blank">
+      <a href="https://pronos-ai.orns.me" target="_blank">
         <img src="https://img.shields.io/badge/🔗_Visitar_Proyecto-00B8D4?style=for-the-badge" alt="Visitar" />
       </a>
       <br><br>
