@@ -192,5 +192,9 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="48" height="48" alt="Sass" />
       <br>Sass
     </td>   
+    <td align="center" width="96">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="48" height="48" alt="HTML5" />
+      <br>HTML5
+    </td>
   </tr>
 </table>   
