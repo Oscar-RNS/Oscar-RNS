@@ -51,6 +51,24 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="20" height="20" alt="TypeScript" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="20" height="20" alt="Tailwind" />
     </td>
+    <td align="center" width="300" valign="top">
+      <a href="https://movie.orns.me" target="_blank">
+        <img src="https://img.shields.io/badge/🔗_Visitar_Proyecto-00B8D4?style=for-the-badge" alt="Visitar" />
+      </a>
+      <br><br>
+      <b>🎲 Pronos AI</b><br>
+      <small>
+        Plataforma web de análisis estadístico y modelado probabilístico para los sorteos de Melate, Melate Retro y Chispazo.
+      </small>
+      <br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="20" height="20" alt="Python" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" width="20" height="20" alt="Django" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="20" height="20" alt="NumPy" /> 
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-plain.svg" width="20" height="20" alt="Pandas" /> 
+      <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/daisyui.svg" width="20" height="20" alt="daisyUI" />      
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="20" height="20" alt="Tailwind" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" width="20" height="20" alt="Apache" />
+    </td>
     
   </tr>
 </table>   
