@@ -18,7 +18,7 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
 <table>
   <tr>
     <td align="center" width="300" valign="top">
-      <a href="https://sintoniatotal.orns.com" target="_blank">
+      <a href="https://sintoniatotal.orns.me" target="_blank">
         <img src="https://img.shields.io/badge/🔗_Visitar_Proyecto-00B8D4?style=for-the-badge" alt="Visitar" />
       </a>
       <br><br>
