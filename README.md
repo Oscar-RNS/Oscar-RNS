@@ -24,7 +24,7 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <br><br>
       <b>📻 SINTONÍA TOTAL</b><br>
       <small>
-        Sitio de radio en vivo y descubrimiento musical.
+        Sitio de radio en vivo con motor de descubrimiento musical: playlists curadas, recomendaciones por género/mood y streaming en tiempo real.
       </small>
       <br><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" width="20" height="20" alt="Next.js" />
