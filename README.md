@@ -24,7 +24,7 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <br><br>
       <b>📻 SINTONÍA TOTAL</b><br>
       <small>
-        Descripción breve de lo que resuelve el proyecto.
+        Sitio de radio en vivo y descubrimiento musical.
       </small>
       <br><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-plain.svg" width="20" height="20" alt="Next.js" />
@@ -32,6 +32,24 @@ Enfocado en **seguridad aplicativa** e integración de **agentes de inteligencia
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="20" height="20" alt="TypeScript" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="20" height="20" alt="Tailwind" />
     </td>
+    <td align="center" width="300" valign="top">
+      <a href="https://movie.orns.me" target="_blank">
+        <img src="https://img.shields.io/badge/🔗_Visitar_Proyecto-00B8D4?style=for-the-badge" alt="Visitar" />
+      </a>
+      <br><br>
+      <b>🎬 TMDB — Movie Discovery</b><br>
+      <small>
+        Aplicación web de descubrimiento de películas conectada a la API de The Movie Database a través de un proxy Express.
+      </small>
+      <br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vite/vite-original.svg" width="20" height="20" alt="Vite" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="24" alt="React" />
+      <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/tanstack.svg" width="20" height="20" alt="TanStack" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="20" height="20" alt="Express" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" width="20" height="20" alt="TypeScript" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="20" height="20" alt="Tailwind" />
+    </td>
+    
   </tr>
 </table>   
 
